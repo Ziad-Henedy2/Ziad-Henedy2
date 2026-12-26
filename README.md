@@ -2,9 +2,11 @@
 
 **Junior Data Engineer** | Python, SQL, PostgreSQL
 
-Hi, and thanks for stopping by. I build ELT pipelines that load raw data, check its quality, clean it and model it for reporting. The latest one handles 20 million rows in PostgreSQL.
+Hi, and thanks for stopping by. I'm a data engineer at the start of my career, and I build pipelines that turn raw data into something a business can report on and rely on. My work covers the full path: loading data from its source, checking its quality, cleaning it, and modeling it for analysis.
 
-I have a degree in artificial intelligence, and I spent a year working on a factory's finances. I went on to build the management system it uses today. That experience is why I start with the business question and work back to the data.
+I pay the most attention to data quality and clear modeling. When a record is rejected, the reason should be on file. When someone opens a table, they should be able to tell what it holds and where it came from.
+
+My degree is in artificial intelligence, and I have worked both on a company's finances and on the software it runs on. Seeing how people use numbers to make decisions taught me to start with the business question and work back to the data.
 
 ## Projects
 
