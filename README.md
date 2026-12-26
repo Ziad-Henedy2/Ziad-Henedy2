@@ -1,30 +1,33 @@
-# Hi, I'm Ziad
+# Ziad Henedy
 
-I'm a junior data engineer from Egypt. I like taking data that nobody trusts, finding out what is wrong with it, and putting it somewhere people can use it.
+**Junior Data Engineer** | Python, SQL, PostgreSQL
 
-Before that I worked in a factory, following the money coming in and going out and deciding what was worth buying. I ended up building a management system for it, and two factories use it today.
+Hi, and thanks for stopping by. I build ELT pipelines that load raw data, check its quality, clean it and model it for reporting. The latest one handles 20 million rows in PostgreSQL.
 
-### Projects
+I have a degree in artificial intelligence, and I spent a year working on a factory's finances. I went on to build the management system it uses today. That experience is why I start with the business question and work back to the data.
 
-**[NYC Taxi ELT Pipeline](https://github.com/Ziad-Henedy2/nyc-taxi-elt-pipeline)**
-20 million taxi trips loaded into PostgreSQL, cleaned, and modeled as a star schema. My favorite find: one vendor writes the same fees down twice, so adding up the columns gives the wrong total.
+## Projects
 
-**[Potato Leaf Disease Detector](https://github.com/Ziad-Henedy2/Potato-Leaves-Disease-Detector-APP)**
-My graduation project. A phone app that recognizes potato leaf diseases from a photo, with 95% accuracy on 1,110 test images. My family grows potatoes, so I had a reason to care.
+| Project | What it does | Built with |
+|---|---|---|
+| [NYC Taxi ELT Pipeline](https://github.com/Ziad-Henedy2/nyc-taxi-elt-pipeline) | Loads 20 million taxi trips, validates them, records a reason for each of the 300,142 rejected rows and builds a star schema | Python, PostgreSQL, DuckDB |
+| Mizan (private) | Management system for daily transactions, stock, customers and invoices, used by two factories | Electron, Supabase |
+| [Potato Leaf Disease Detector](https://github.com/Ziad-Henedy2/Potato-Leaves-Disease-Detector-APP) | Mobile app that identifies leaf diseases from a photo, with 95% accuracy on 1,110 test images. Graduation project, graded Excellent | TensorFlow, Flask, Flutter |
+| [Telecom Customer Churn](https://github.com/Ziad-Henedy2/Telecom-Customer-Churn-Prediction) | Analysis of 7,043 customers to understand who leaves and why. Hackathon project, team of three | pandas, scikit-learn |
 
-**[Telecom Customer Churn](https://github.com/Ziad-Henedy2/Telecom-Customer-Churn-Prediction)**
-A hackathon project with two teammates on why customers leave.
+## Skills
 
-### What I work with
+- **Data engineering:** SQL, PostgreSQL, ELT/ETL, star schema modeling, data quality checks, DuckDB, Parquet
+- **Programming:** Python, pandas, scikit-learn, TensorFlow, Flask, Git
+- **Currently learning:** Spark, Databricks, Airflow
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+## Education and certifications
 
-Learning next: Spark, Databricks and Airflow.
+- Bachelor's degree, Artificial Intelligence track, Arab Open University, also awarded by The Open University (UK)
+- Associate Data Engineer in SQL, DataCamp
+- Machine Learning Specialization, Stanford and DeepLearning.AI
+- Data science training, Digital Egypt Pioneers Initiative (DEPI)
 
-### Get in touch
+## Contact
 
-[LinkedIn](https://eg.linkedin.com/in/ziadhenedy/ar) · ziadhenedy010@gmail.com
+I am always glad to talk about data work. You can reach me on [LinkedIn](https://www.linkedin.com/in/ziadhenedy) or at ziadhenedy010@gmail.com.
